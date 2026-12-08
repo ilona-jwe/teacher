@@ -1,0 +1,56 @@
+.information {
+    padding: 60px 0;
+}
+.information__container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    max-height: 850px;
+    align-content: space-between;
+    row-gap: 15px;
+}
+.information__title {
+    font-weight: 500;
+    font-size: 48px;
+    max-width: 410px;
+    margin-bottom: 50px;
+}
+
+.information__text {
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 26px;
+    text-align: justify;
+}
+
+.goals__text {
+    margin-bottom: 15px;
+}
+
+.goals__list {
+    list-style: disc;
+}
+
+.goals__list_item {
+    margin-left: 40px;
+}
+
+.goals__list_header {
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.diary__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 15px;
+}
+
+table, th, td {
+    border: 1px solid #000;
+    padding: 5px;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
