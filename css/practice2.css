@@ -54,3 +54,13 @@ table, th, td {
     margin-top: 20px;
     border-collapse: collapse;
 }
+
+.plans__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.plans__item:not(:last-child) {
+    margin-bottom: 15px;
+}
